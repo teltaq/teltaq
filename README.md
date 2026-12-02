@@ -14,11 +14,14 @@ Runnable code for building on Teltaq. Each repository has its own README, tests 
 | Repository | What it shows |
 |---|---|
 | [teltaq-api-python](https://github.com/teltaq/teltaq-api-python) | The Data Plane API (`/v1`) from Python with the OpenAI SDK: chat, agents, workflows, documents, decisions, app and suite runs |
+| [teltaq-api-node](https://github.com/teltaq/teltaq-api-node) | The same console in TypeScript, on the OpenAI Node SDK |
+| [teltaq-examples](https://github.com/teltaq/teltaq-examples) | Agents, workflows, a form app and a suite to import in a click |
+| [teltaq-code-tools](https://github.com/teltaq/teltaq-code-tools) | Python and JavaScript code tools, a harness to run them locally, and an agent and app built on them |
+| [teltaq-northwind-api](https://github.com/teltaq/teltaq-northwind-api) | A mock order API and a support agent whose HTTP tools look orders up and issue refunds |
 | [teltaq-mcp-client](https://github.com/teltaq/teltaq-mcp-client) | Calling a Teltaq agent published as an MCP server from Claude Desktop, Claude Code, Cursor, VS Code, Python and Node |
 | [teltaq-mcp-http-server](https://github.com/teltaq/teltaq-mcp-http-server) | Starter: a remote MCP server Teltaq can call, with form and URL elicitation |
 | [teltaq-mcp-stdio-server](https://github.com/teltaq/teltaq-mcp-stdio-server) | Starter: a local MCP server for Teltaq for desktop, standard library only |
 
-More are on the way: a Node API client, code tools, importable agents, apps and suites, and
-end-to-end demos.
+End-to-end demos are on the way.
 
 Found a security problem? Email security@teltaq.com.
